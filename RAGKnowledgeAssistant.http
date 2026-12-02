@@ -1,0 +1,6 @@
+@RAGKnowledgeAssistant_HostAddress = http://localhost:5070
+
+GET {{RAGKnowledgeAssistant_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

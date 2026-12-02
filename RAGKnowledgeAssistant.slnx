@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RAGKnowledgeAssistant.csproj" />
+  <Project Path="RAGKnowledgeAssistant.Domain/RAGKnowledgeAssistant.Domain.csproj" />
+  <Project Path="RAGKnowledgeAssistant.Application/RAGKnowledgeAssistant.Application.csproj" />
+  <Project Path="RAGKnowledgeAssistant.Infrastructure/RAGKnowledgeAssistant.Infrastructure.csproj" />
+</Solution>

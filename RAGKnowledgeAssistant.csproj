@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.10" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="RAGKnowledgeAssistant.Application\RAGKnowledgeAssistant.Application.csproj" />
+    <ProjectReference Include="RAGKnowledgeAssistant.Domain\RAGKnowledgeAssistant.Domain.csproj" />
+    <ProjectReference Include="RAGKnowledgeAssistant.Infrastructure\RAGKnowledgeAssistant.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="**\bin\**" />
+    <Compile Remove="**\obj\**" />
+  </ItemGroup>
+
+</Project>
